@@ -108,7 +108,7 @@
         </Component>
         <Component class="javax.swing.JLabel" name="userNameLabel">
           <Properties>
-            <Property name="text" type="java.lang.String" value="User&apos;s Name"/>
+            <Property name="text" type="java.lang.String" value="Ore wa nammue Desu?"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JTextField" name="userNameTextField">
@@ -118,7 +118,7 @@
         </Component>
         <Component class="javax.swing.JLabel" name="passwordLabel">
           <Properties>
-            <Property name="text" type="java.lang.String" value="Password"/>
+            <Property name="text" type="java.lang.String" value="Passwordo Desu?"/>
           </Properties>
         </Component>
         <Component class="javax.swing.JPasswordField" name="loginPasswordField">
